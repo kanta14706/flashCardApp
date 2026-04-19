@@ -1,0 +1,18 @@
+.chart-series-line {
+    -fx-stroke-width: 2px;
+    -fx-effect: null;
+}
+
+.default-color0.chart-series-line { -fx-stroke: #4169E1;
+}
+
+.default-color0.chart-line-symbol{ -fx-background-color: #4169E1;
+}
+
+.default-color1.chart-series-line { -fx-stroke: #4169E1;
+}
+
+.default-color1.chart-line-symbol{ -fx-background-color: #4169E1;
+}
+
+
